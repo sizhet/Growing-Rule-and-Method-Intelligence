@@ -221,6 +221,13 @@ See [CITATION.cff](CITATION.cff) for citation metadata and [LICENSE](LICENSE) fo
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Discover intelligence. Utilize it under explicit constraints. Help it mature. Preserve its residuals. Relay its learning opportunities.**
 
 *From using mature intelligence to cultivating growing intelligence — through independent validation, active partnership, and confidence-governed evolution.*
