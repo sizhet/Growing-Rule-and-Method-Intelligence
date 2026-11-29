@@ -76,7 +76,7 @@ Distinguish three kinds of change:
 
 Let E be the observation history, I the interpretation set, and G the graph projection. A candidate transition is
 
-$$G_{t+1}=\operatorname{CDE}(G_t,\Delta E_t,\Delta I_t,\Delta S_t;\Pi_t),$$
+$$G_{t+1}=\mathrm{CDE}(G_t,\Delta E_t,\Delta I_t,\Delta S_t;\Pi_t),$$
 
 where Pi is the governing policy. This notation describes an interface, not a claim that every update is valid or uniquely determined. Raw ingestion and semantic admission are separate transactions. Structural changes may be deferred, rejected, or applied to a sandbox graph. Version checks prevent concurrent proposals from silently overwriting each other.
 

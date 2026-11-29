@@ -245,7 +245,7 @@ A digital plugin is appropriate only when its operational semantics and acceptan
 Let the system state be X_t = (R_t, T_t, M_t, Q_t), representing rule, transfer, method, and evaluation repositories. Let L_t be an append-only evidence ledger. A conceptual update is:
 
 $$
-X_{t+1}=\operatorname{CDE}(X_t,\Delta_t;L_{t+1},K_t).
+X_{t+1}=\mathrm{CDE}(X_t,\Delta_t;L_{t+1},K_t).
 $$
 
 Here Delta_t is a proposed typed change and K_t is the applicable constraint set. This is an architectural abstraction, not a proven convergence equation.

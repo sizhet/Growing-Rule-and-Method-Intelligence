@@ -227,7 +227,7 @@ An LLM must not erase an observation merely because it conflicts with prior know
 A conceptual interface is:
 
 $$
-G_{t+1}=\operatorname{CDE}(G_t,\Delta E_t,\Delta S_t),
+G_{t+1}=\mathrm{CDE}(G_t,\Delta E_t,\Delta S_t),
 $$
 
 where the evidence delta and candidate structural delta remain distinguishable. This is an architectural interface, not a completed update algorithm.

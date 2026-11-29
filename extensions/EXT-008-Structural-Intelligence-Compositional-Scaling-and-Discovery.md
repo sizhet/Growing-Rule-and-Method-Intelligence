@@ -164,9 +164,9 @@ The proposed architecture connects this extension to Mountain-Echo Search and Mu
 
 A candidate discovery action a may be ranked by an illustrative objective:
 
-\[
+$$
 J(a)=w_u U(a)+w_i I(a)+w_r L(a)+w_s S(a)-w_c C(a)-w_d D(a)-w_h H(a).
-\]
+$$
 
 Here U is estimated downstream utility, I information value, L residual-localization value, S potential reuse value, C execution cost, D delay cost, and H maintenance burden. All quantities require declared scales and estimation methods. Unknown values are not silently set to zero.
 

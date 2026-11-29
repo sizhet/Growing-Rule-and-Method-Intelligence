@@ -165,7 +165,7 @@ Self-loops MAY be retained for persistence or recurrence analysis. They MUST NOT
 
 For distinct nodes A and B, compute independent maximum-flow problems on the same eligible graph snapshot:
 
-$$F_+=\operatorname{MaxFlow}(G,A,B),\qquad F_-=\operatorname{MaxFlow}(G,B,A).$$
+$$F_+=\mathrm{MaxFlow}(G,A,B),\qquad F_-=\mathrm{MaxFlow}(G,B,A).$$
 
 The original directional Vote score is D1 = (F+ − F−)/F+ when F+ > 0. A symmetric alternative is D2 = (F+ − F−)/(F+ + F−) when the denominator is positive. Undefined values MUST be returned as undefined with a reason, not zero or perfect confidence. D1 may be negative without a finite lower bound; D2 lies in [-1,1].
 

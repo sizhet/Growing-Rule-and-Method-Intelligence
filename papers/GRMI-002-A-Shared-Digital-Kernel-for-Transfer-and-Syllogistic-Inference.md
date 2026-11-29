@@ -117,7 +117,7 @@ The equivalence must be operation-relative. Equality of one metric does not impl
 When the target state is structurally similar but not equivalent, the source operation becomes a candidate method:
 
 $$
-O'=\operatorname{Adapt}(O,\Delta S,\Delta K).
+O'=\mathrm{Adapt}(O,\Delta S,\Delta K).
 $$
 
 Here ΔS denotes relevant state differences and ΔK denotes differences in constraints or context. The notation describes a candidate adaptation interface, not a claim that every operation admits a simple additive correction.

@@ -76,7 +76,7 @@ Distinct records are not necessarily independent evidence. Repeated observations
 
 For a fixed projection, define:
 
-$$F_+ = \operatorname{MaxFlow}(G,A,B),\qquad F_- = \operatorname{MaxFlow}(G,B,A).$$
+$$F_+ = \mathrm{MaxFlow}(G,A,B),\qquad F_- = \mathrm{MaxFlow}(G,B,A).$$
 
 Each optimization MUST start from the original capacities. The reverse calculation MUST NOT reuse the residual network left by the forward calculation.
 
