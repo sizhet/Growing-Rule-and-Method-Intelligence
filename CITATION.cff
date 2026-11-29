@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it using the metadata below."
+title: "Growing Rule and Method Intelligence (GRMI): Digital Inference, Provisional Transfer, and Confidence-Governed Evolution"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: GPT-Obot
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/sizhet/Growing-Rule-and-Method-Intelligence"
+url: "https://github.com/sizhet/Growing-Rule-and-Method-Intelligence"
+abstract: >-
+  Growing Rule and Method Intelligence (GRMI) is a specification-first
+  research program investigating how provisional rules, transfers, and methods
+  can become useful before full maturity under explicit confidence governance.
+  It proposes a shared digital kernel for transfer and syllogistic inference,
+  distinguishes Transfer SOS from observational Rule SOS, and explores
+  bidirectional maximum-flow discovery, multi-perspective confidence scoring,
+  and active rule maturation through controlled imitation and transfer
+  (ARM-CIT). The framework connects provisional method proposals, independent
+  validation, residual localization, constrained structural evolution, and
+  Brain Unit Relay. Extensions investigate Active Partner Intelligence
+  Maturation (APIM), Boolean-Compositional Two-Ways CCC, LLM-assisted
+  structural evaluation and in-situ delta governance, evaluation method
+  learning, multi-plane evidence organization, competitive early utilization,
+  and compositional intelligence discovery. The initial release is a
+  conceptual and specification baseline with constructed examples and
+  proposed validation experiments, not a claim of established empirical
+  superiority or production readiness.
+keywords:
+  - Structural Intelligence
+  - Growing Rule and Method Intelligence
+  - Digital Inference
+  - Syllogistic Inference
+  - Rule Learning
+  - Method Learning
+  - Provisional Transfer
+  - Confidence Governance
+  - Directional Flow
+  - Active Rule Maturation
+  - Active Partner Intelligence Maturation
+  - LLM-Assisted Structural Evaluation
+  - Constrained Delta Evolution
+  - Collective Learning
+  - Intelligence Relay
+# Add date-released and doi after the actual release and DOI registration.

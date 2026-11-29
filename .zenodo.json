@@ -1,0 +1,34 @@
+{
+  "title": "Growing Rule and Method Intelligence (GRMI): Digital Inference, Provisional Transfer, and Confidence-Governed Evolution",
+  "description": "<p>Growing Rule and Method Intelligence (GRMI) is a specification-first research program investigating how rules, transfers, and methods can become useful before full maturity and how confidence-governed utilization may contribute to their subsequent maturation.</p><p>The framework explores a shared State–Operation–State kernel for digital inference and transfer, distinguishes Transfer SOS from observational Rule SOS, and proposes directional-flow discovery, multi-perspective confidence scoring, and provisional method proposals. Directional scores are treated as discovery signals rather than calibrated probabilities or logical proofs.</p><p>Active Rule Maturation through Controlled Imitation and Transfer (ARM-CIT) investigates how controlled experiments can generate informative evidence for rule refinement. Active Partner Intelligence Maturation (APIM) extends this principle to cooperative intelligence units. Additional research directions include LLM-assisted structural evaluation and in-situ delta governance, Boolean-Compositional Two-Ways CCC, evaluation method learning, multi-plane evidence organization, and compositional intelligence discovery.</p><p>Version 0.1.0 establishes an initial research and specification baseline, with conceptual papers, specifications, illustrative examples, extensions, testable hypotheses, and a bottom-up validation roadmap. The proposed mechanisms are not presented as empirically established capabilities. Independent validation, explicit residuals, provenance, and confidence governance remain central to the research program.</p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    },
+    {
+      "name": "GPT-Obot"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "language": "eng",
+  "keywords": [
+    "Structural Intelligence",
+    "Growing Rule and Method Intelligence",
+    "Digital Inference",
+    "Rule Learning",
+    "Method Learning",
+    "Provisional Intelligence",
+    "Confidence Governance",
+    "Rule SOS",
+    "Controlled Imitation and Transfer",
+    "Active Rule Maturation",
+    "Active Partner Intelligence Maturation",
+    "LLM-Assisted Evaluation",
+    "Constrained Delta Evolution",
+    "Multi-Plane Intelligence",
+    "Collective Learning"
+  ]
+}

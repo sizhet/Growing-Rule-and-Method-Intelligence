@@ -1,0 +1,25 @@
+Growing Rule and Method Intelligence (GRMI)
+Digital Inference, Provisional Transfer, and Confidence-Governed Evolution
+
+Sizhe Tan & GPT-Obot | v0.1.0 | Apache-2.0
+
+From using mature intelligence to cultivating growing intelligence.
+
+Must intelligence become mature before it becomes useful? Can one intelligence unit actively help another intelligence unit mature? Can intelligence govern its own structural growth at every incoming evidence delta?
+
+Growing Rule and Method Intelligence (GRMI) is a specification-first research program investigating how rules, transferable operations, and methods can be discovered, provisionally utilized, independently validated, and progressively refined under explicit confidence and risk governance.
+
+The program begins with a shared State–Operation–State digital kernel for inference and transfer, while preserving the distinction between deductive validity and approximate structural transfer. It distinguishes Transfer SOS, which accumulates tested transfer outcomes, from Rule SOS, which organizes potentially heterogeneous and unresolved evidence. Bidirectional maximum flow and vote-based scoring are explored as candidate rule-discovery mechanisms, not as logical proof or calibrated probabilities. Multi-perspective scoring, provenance, counterevidence, and residual localization provide additional mechanisms for rule refinement.
+
+A central hypothesis is that controlled utilization of provisional intelligence can itself contribute to intelligence maturation. Active Rule Maturation through Controlled Imitation and Transfer (ARM-CIT) investigates whether targeted, controlled experiments can convert selected observational rule-discovery problems into more tractable validation problems. Active Partner Intelligence Maturation (APIM) generalizes this idea: an intelligence unit may use its comparative advantages to design learning opportunities that help another intelligence unit improve.
+
+GRMI extends these principles to growing method learning, provisional method proposals, and Brain Unit Relay. It also investigates LLM-assisted structural evaluation at the point of evidence ingestion, where semantic judgments may help identify hidden perspectives, ambiguous state definitions, and problematic graph deltas before they propagate. Raw observations, model judgments, and independently validated outcomes remain distinct. Further research extensions address Boolean-Compositional Two-Ways CCC, learning the methods of evaluation, multi-plane evidence organization, competitive early utilization, and the hypothesis of compositional intelligence discovery.
+
+The v0.1.0 research baseline is organized around 12 papers, 8 specifications, 8 examples, 8 extensions, 7 research documents, and 12 conceptual figures. Three initial bottom-up MVP priorities are digital rule discovery, active rule maturation through controlled transfer, and LLM-assisted in-situ delta governance. The proposed mechanisms and comparative advantages remain subject to conformance testing, controlled experiments, and external validation; the release is not a claim of a completed or empirically established intelligence system.
+
+GRMI invites researchers in rule learning, active learning, automated reasoning, method learning, LLM evaluation, and hybrid AI architectures to contribute counterexamples, reproducible experiments, alternative algorithms, and localized residuals. Collective Learning can relay not only validated intelligence assets, but also the next meaningful learning opportunity.
+
+Repository (planned release location):
+https://github.com/sizhet/Growing-Rule-and-Method-Intelligence
+
+Keywords: Structural Intelligence; Rule Learning; Digital Inference; Method Transfer; Method Learning; Confidence Governance; Provisional Intelligence; Active Learning; Controlled Experiments; Rule SOS; ARM-CIT; APIM; LLM-Assisted Evaluation; Structural Evolution; Collective Learning.
