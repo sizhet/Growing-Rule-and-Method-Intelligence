@@ -293,7 +293,7 @@ Relay these questions to SPEC-004, SPEC-005, SPEC-007, EX-004 and EX-005. Relate
 - [SPEC-004 — Growing Rule Confidence Contract](../specs/SPEC-004-Growing-Rule-Confidence-Contract.md)
 - [EX-004 — Hidden Perspectives and Rule Refinement](EX-004-Hidden-Perspectives-and-Rule-Refinement.md)
 
-Links follow the planned repository layout and may remain unresolved until assembly.
+Links follow the repository layout and may remain unresolved until assembly.
 
 ## 17. Closing principle
 

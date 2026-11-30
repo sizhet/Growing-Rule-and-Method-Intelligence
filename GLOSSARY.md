@@ -299,7 +299,7 @@ The following planned repository assets provide more detailed contracts:
 - [Structural claims registry](research/STRUCTURAL-CLAIMS-REGISTRY.md)
 - [Open residuals and relay](research/OPEN-RESIDUALS-AND-RELAY.md)
 
-When introducing or changing a term, record its stable identifier, definition version, semantic type, scope, source references, incompatible interpretations, and migration requirements. An unresolved definition conflict should become an explicit research residual. In particular, imported SI terminology and abbreviations should be reconciled with their originating repositories before release. The links above follow the planned repository layout and require final repository-level verification.
+When introducing or changing a term, record its stable identifier, definition version, semantic type, scope, source references, incompatible interpretations, and migration requirements. An unresolved definition conflict should become an explicit research residual. In particular, imported SI terminology and abbreviations should be reconciled with their originating repositories before release. The links above follow the repository layout and require final repository-level verification.
 
 **Preserve semantic boundaries. Make intelligence addressable. Let definitions evolve without losing their provenance.**
 

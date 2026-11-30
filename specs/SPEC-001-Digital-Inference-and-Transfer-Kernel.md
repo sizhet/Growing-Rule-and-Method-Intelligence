@@ -304,7 +304,7 @@ Related planned specifications:
 - [EX-001 — Digital Syllogism and Family Tree Inheritance](../examples/EX-001-Digital-Syllogism-and-Family-Tree-Inheritance.md)
 - [EX-002 — Transfer SOS versus Rule SOS](../examples/EX-002-Transfer-SOS-versus-Rule-SOS.md)
 
-These relative links refer to the planned GRMI repository structure; companion artifacts may not yet exist.
+These relative links refer to the GRMI repository structure; companion artifacts may not yet exist.
 
 ## 18. Closing engineering principle
 

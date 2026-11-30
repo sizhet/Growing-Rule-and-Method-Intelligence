@@ -318,7 +318,7 @@ Companion documents:
 - [EX-001 — Digital Syllogism and Family Tree Inheritance](../examples/EX-001-Digital-Syllogism-and-Family-Tree-Inheritance.md)
 - [TESTABLE-HYPOTHESES](../research/TESTABLE-HYPOTHESES.md)
 
-Companion links follow the planned repository structure; some assets may not yet exist during initial drafting.
+Companion links follow the repository structure; some assets may not yet exist during initial drafting.
 
 ## 17. Conclusion
 

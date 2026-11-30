@@ -60,7 +60,7 @@ flowchart TD
 
 The diagram is a logical architecture, not a mandatory serial runtime. A deterministic, already validated rule may bypass exploratory discovery. A failed gate may produce a question rather than an execution request. Validation and evaluation can operate asynchronously, provided that version and dependency boundaries remain explicit.
 
-See [GRMI-001](GRMI-001-From-Digital-Transfer-to-Growing-Rule-and-Method-Intelligence.md) and the planned [grand architecture figure](../figures/Fig-001-GRMI-Grand-Architecture.png).
+See [GRMI-001](GRMI-001-From-Digital-Transfer-to-Growing-Rule-and-Method-Intelligence.md) and [grand architecture figure](../figures/Fig-001-GRMI-Grand-Architecture.png).
 
 ## 3. A minimal typed intelligence kernel
 
@@ -368,7 +368,7 @@ Planned specifications:
 - [SPEC-007 — LLM-Assisted Delta Evaluation](../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md)
 - [SPEC-008 — Growing Intelligence Lifecycle and Relay](../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md)
 
-The integrated experiment is planned in [EX-008](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md). Research status, baselines, and unresolved obligations belong in [VALIDATION-ROADMAP](../research/VALIDATION-ROADMAP.md), [CLAIMS-AND-EVIDENCE](../research/CLAIMS-AND-EVIDENCE.md), and [OPEN-RESIDUALS-AND-RELAY](../research/OPEN-RESIDUALS-AND-RELAY.md). The [implementation directory](../implementation/README.md) should distinguish planned components from executable artifacts. Links refer to the planned repository layout and may not resolve until companion files are generated.
+The integrated experiment is planned in [EX-008](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md). Research status, baselines, and unresolved obligations belong in [VALIDATION-ROADMAP](../research/VALIDATION-ROADMAP.md), [CLAIMS-AND-EVIDENCE](../research/CLAIMS-AND-EVIDENCE.md), and [OPEN-RESIDUALS-AND-RELAY](../research/OPEN-RESIDUALS-AND-RELAY.md). The [implementation directory](../implementation/README.md) should distinguish planned components from executable artifacts. Links refer to the repository layout and may not resolve until companion files are generated.
 
 ## 20. Conclusion
 

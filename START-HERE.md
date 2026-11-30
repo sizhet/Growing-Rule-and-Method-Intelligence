@@ -175,7 +175,7 @@ Cross-program relay opportunities include IBMT, DGML-IFL, MET, SIF, WE-SIO, CDE,
 
 Use [CONTENTS](CONTENTS.md) for the complete document index, [GLOSSARY](GLOSSARY.md) for terminology, [FIGURE-INDEX](FIGURE-INDEX.md) for illustrations, and [FUTURE-DIRECTIONS](FUTURE-DIRECTIONS.md) for longer-horizon research. See [CHANGELOG](CHANGELOG.md), [CITATION.cff](CITATION.cff), and [LICENSE](LICENSE) for versioning, citation, and licensing.
 
-The DOI should be added only after registration. Repository links in this guide follow the planned v0.1.0 layout and should be checked against the release tree.
+The DOI should be added only after registration. Repository links in this guide follow the v0.1.0 layout and should be checked against the release tree.
 
 ---
 

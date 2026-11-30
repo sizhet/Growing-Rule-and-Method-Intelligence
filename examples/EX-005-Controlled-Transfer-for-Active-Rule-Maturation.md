@@ -275,7 +275,7 @@ Stage 1: reproduce deterministic calculations. Stage 2: introduce measurement no
 
 The hypothesis set may omit the true mechanism. A wrong simulator may produce internally consistent but externally invalid evidence. Intervention costs and risks may dominate information gain. State matching may conceal confounding variables. Binary endpoints may discard valuable continuous measurements. LLM-proposed perspectives may be useful but require independent checking. Active experiments can create selection bias; they must not be pooled blindly with natural event frequencies.
 
-Relay these residuals to [EX-004](EX-004-Hidden-Perspectives-and-Rule-Refinement.md), [SPEC-005](../specs/SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md), [SPEC-008](../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md), and the planned [APIM extension](../extensions/EXT-001-Active-Partner-Intelligence-Maturation.md). Repository-relative links are intended for the planned GRMI layout and have not been checked against a complete checkout.
+Relay these residuals to [EX-004](EX-004-Hidden-Perspectives-and-Rule-Refinement.md), [SPEC-005](../specs/SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md), [SPEC-008](../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md), and [APIM extension](../extensions/EXT-001-Active-Partner-Intelligence-Maturation.md). Repository-relative links are intended for the planned GRMI layout and have not been checked against a complete checkout.
 
 ## 16. Closing principle
 

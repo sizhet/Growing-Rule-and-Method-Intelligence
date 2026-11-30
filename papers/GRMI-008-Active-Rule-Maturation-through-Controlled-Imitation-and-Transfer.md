@@ -267,7 +267,7 @@ An LLM may help propose hidden conditions, critique matching assumptions, identi
 
 LLM judgments are not experimental outcomes. They must be stored separately from raw observations and independently validated scores. An LLM's agreement with a rule must not be counted as an additional observed success. Disagreement between the LLM and the digital evaluator can instead become an Evaluation Residual and motivate a new question.
 
-The raw event layer remains append-only or otherwise audit-preserving. The interpretation layer and evolving Rule Calling Graph may be revised through CDE. See [GRMI-006](GRMI-006-Confidence-Scoring-Trees-for-Growing-Rules.md) and the planned [GRMI-010](GRMI-010-LLM-Assisted-Delta-Scoring-and-Rule-Graph-Evolution.md).
+The raw event layer remains append-only or otherwise audit-preserving. The interpretation layer and evolving Rule Calling Graph may be revised through CDE. See [GRMI-006](GRMI-006-Confidence-Scoring-Trees-for-Growing-Rules.md) and [GRMI-010](GRMI-010-LLM-Assisted-Delta-Scoring-and-Rule-Graph-Evolution.md).
 
 ## 13. Active Partner Intelligence Maturation
 
@@ -387,7 +387,7 @@ Key open residuals include experiment selection under weak evidence, transferabi
 - [EXT-006 — Multi-Plane Evidence and Validation Intelligence](../extensions/EXT-006-Multi-Plane-Evidence-and-Validation-Intelligence.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
 
-Companion assets are part of the planned GRMI v0.1.0 repository; links may remain unresolved until those assets are generated. Potential cross-repository relays include IBMT, DGML-IFL, AQSI, SIF, CDE, and UIERU.
+Companion assets are part of the GRMI v0.1.0 repository; links may remain unresolved until those assets are generated. Potential cross-repository relays include IBMT, DGML-IFL, AQSI, SIF, CDE, and UIERU.
 
 ## 20. Conclusion
 

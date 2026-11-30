@@ -270,7 +270,7 @@ The directions in this document are hypotheses, design opportunities or proposed
 - [Validation Roadmap](research/VALIDATION-ROADMAP.md) — immediate engineering priorities.
 - [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md) — addressable research opportunities.
 
-The cross-program relay destinations and internal asset references are based on the planned v0.1.0 organization and require release-time verification.
+The cross-program relay destinations and internal asset references are based on the v0.1.0 organization and require release-time verification.
 
 ## 19. Closing perspective
 

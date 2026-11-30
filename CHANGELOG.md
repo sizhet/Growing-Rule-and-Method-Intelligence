@@ -77,7 +77,7 @@ No experimental success or future release date is implied by these plans.
 
 ### Added — Research Asset Baseline
 
-The planned v0.1.0 inventory comprises 71 files, including the following 55 core research assets. Inventory counts describe the intended release structure, not an independently audited publication manifest.
+The v0.1.0 inventory comprises 71 files, including the following 55 core research assets. Inventory counts describe the intended release structure, not an independently audited publication manifest.
 
 | Asset family | Count | Scope |
 |---|---:|---|

@@ -299,7 +299,7 @@ Read alongside:
 - [EX-005 — Controlled Transfer for Active Rule Maturation](EX-005-Controlled-Transfer-for-Active-Rule-Maturation.md)
 - [EXT-001 — Active Partner Intelligence Maturation](../extensions/EXT-001-Active-Partner-Intelligence-Maturation.md)
 
-Suggested figure: `../figures/Fig-003-Transfer-SOS-versus-Rule-SOS.png`. Links follow the planned repository structure and may not resolve until all assets are assembled. Example schemas are illustrative subsets; field-level integration review remains required.
+Suggested figure: `../figures/Fig-003-Transfer-SOS-versus-Rule-SOS.png`. Links follow the repository structure and may not resolve until all assets are assembled. Example schemas are illustrative subsets; field-level integration review remains required.
 
 ## 18. Conclusion
 

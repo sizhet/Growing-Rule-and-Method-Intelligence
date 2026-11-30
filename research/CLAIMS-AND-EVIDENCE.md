@@ -209,7 +209,7 @@ The repository's conceptual coherence and constructed examples motivate implemen
 - [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md)
 - [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md)
 
-Companion paths follow the planned GRMI repository structure and should be checked before release.
+Companion paths follow the GRMI repository structure and should be checked before release.
 
 ## 18. Closing principle
 

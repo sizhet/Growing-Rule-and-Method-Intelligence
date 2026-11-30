@@ -306,7 +306,7 @@ All five hypotheses are open. No numerical experimental results are claimed in t
 
 GRMI's proposed contribution is the integration of these mechanisms around provisional intelligence maturation, rather than reintroducing every component as a new invention.
 
-Relevant external research areas include defeasible reasoning, inductive logic programming, causal inference, active learning, experimental design, online learning, decision theory, and LLM-as-a-judge. A systematic comparison and novelty assessment remain necessary; see the planned [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md).
+Relevant external research areas include defeasible reasoning, inductive logic programming, causal inference, active learning, experimental design, online learning, decision theory, and LLM-as-a-judge. A systematic comparison and novelty assessment remain necessary; see [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md).
 
 ## 14. Reading and implementation roadmap
 

@@ -275,7 +275,7 @@ In high-consequence or irreversible domains, provisional use may be limited to s
 
 ## 15. Related Research and Relay Interfaces
 
-The proposed framework intersects with established work on sequential decision-making, exploration versus exploitation, active learning, Bayesian decision theory, value of information, safe exploration, experimental design, and online learning. These connections should be examined systematically in the planned related-work document. This paper does not claim that provisional decision-making itself is new.
+The proposed framework intersects with established work on sequential decision-making, exploration versus exploitation, active learning, Bayesian decision theory, value of information, safe exploration, experimental design, and online learning. These connections should be examined systematically in the related-work document. This paper does not claim that provisional decision-making itself is new.
 
 The GRMI research contribution to investigate is the integration of provisional rules, transfers, and methods as addressable evolving intelligence objects, with explicit cross-unit relay and structural residual governance.
 

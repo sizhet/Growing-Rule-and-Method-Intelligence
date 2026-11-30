@@ -122,7 +122,7 @@ For example, Rule SOS may ask Transfer SOS to test whether a suspected condition
 
 APIM is not a requirement that every unit continuously assist every other unit. Assistance competes for limited resources and must be prioritized by expected learning value. A unit may decline a request, propose a cheaper alternative, or relay it to a more capable partner.
 
-See [EXT-001](../extensions/EXT-001-Active-Partner-Intelligence-Maturation.md) for the planned generalization beyond the GRMI ecology.
+See [EXT-001](../extensions/EXT-001-Active-Partner-Intelligence-Maturation.md) for the generalization beyond the GRMI ecology.
 
 ## 6. Confidence-governed provisional relay
 
@@ -391,7 +391,7 @@ The following planned repository documents provide complementary entry points:
 - [EX-008 — Integrated Growing Rule and Method Learning Loop](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
 
-Links follow the planned repository structure; some targets may not yet exist. Cross-repository relay candidates include IBMT, DGML-IFL, SIF, CDE, UIERU, and Multi-Plane Organizational Intelligence. These are conceptual integration directions, not assertions of implemented interoperability.
+Links follow the repository structure; some targets may not yet exist. Cross-repository relay candidates include IBMT, DGML-IFL, SIF, CDE, UIERU, and Multi-Plane Organizational Intelligence. These are conceptual integration directions, not assertions of implemented interoperability.
 
 ## 19. Conclusion
 

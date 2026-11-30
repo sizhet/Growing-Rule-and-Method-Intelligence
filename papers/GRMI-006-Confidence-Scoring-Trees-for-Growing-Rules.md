@@ -291,7 +291,7 @@ Planned companion documents:
 - [EXT-005 — Learning the Methods of Evaluation](../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
 
-Related research areas include association-rule mining, probabilistic calibration, multi-criteria decision analysis, active learning, causal inference, experimental design, and LLM-as-a-judge evaluation. A systematic literature comparison and novelty assessment are deferred to the planned baselines document. Companion links may remain unresolved until repository assembly.
+Related research areas include association-rule mining, probabilistic calibration, multi-criteria decision analysis, active learning, causal inference, experimental design, and LLM-as-a-judge evaluation. A systematic literature comparison and novelty assessment are deferred to the baselines document. Companion links may remain unresolved until repository assembly.
 
 ## 18. Conclusion
 

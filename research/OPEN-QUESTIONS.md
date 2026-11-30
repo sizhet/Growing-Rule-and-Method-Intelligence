@@ -263,7 +263,7 @@ Suggested states are OPEN, PROBING, PARTIALLY_RESOLVED, RESOLVED_IN_SCOPE, and S
 
 This agenda contains proposed experiments and interfaces, not executed experimental findings. The question identifiers, priorities, and dependency map are initial editorial choices. Related-work coverage and cross-repository compatibility require further review. Contributors are encouraged to register negative results, cheaper baselines, counterexamples, and alternative formulations, including evidence that a proposed architecture is unnecessary.
 
-Useful companion documents are the planned [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md), [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md), [Validation Roadmap](VALIDATION-ROADMAP.md), and [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md). Verify their availability and links at release time.
+Useful companion documents are [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md), [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md), [Validation Roadmap](VALIDATION-ROADMAP.md), and [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md). Verify their availability and links at release time.
 
 The central unresolved challenge is not simply how to make a rule more confident. It is how to learn which evidence is needed, how to obtain it responsibly, how to interpret it without circular justification, and how to let different intelligence units contribute to that process without confusing their respective responsibilities.
 

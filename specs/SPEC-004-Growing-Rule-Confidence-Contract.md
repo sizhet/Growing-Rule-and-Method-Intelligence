@@ -287,7 +287,7 @@ Open research questions include calibration across perspectives, dependent evide
 
 Related papers: [GRMI-004](../papers/GRMI-004-The-Competitive-Value-of-Provisional-Intelligence.md), [GRMI-006](../papers/GRMI-006-Confidence-Scoring-Trees-for-Growing-Rules.md), [GRMI-008](../papers/GRMI-008-Active-Rule-Maturation-through-Controlled-Imitation-and-Transfer.md), [GRMI-012](../papers/GRMI-012-Engineering-Growing-Intelligence-under-Confidence-Governance.md).
 
-Downstream planned specifications: [SPEC-005](SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md), [SPEC-006](SPEC-006-Provisional-Method-Proposal-and-Validation.md), [SPEC-007](SPEC-007-LLM-Assisted-Delta-Evaluation.md), [SPEC-008](SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md). These links anticipate the planned repository structure; their existence and schema compatibility require release review.
+Downstream planned specifications: [SPEC-005](SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md), [SPEC-006](SPEC-006-Provisional-Method-Proposal-and-Validation.md), [SPEC-007](SPEC-007-LLM-Assisted-Delta-Evaluation.md), [SPEC-008](SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md). These links anticipate the repository structure; their existence and schema compatibility require release review.
 
 ## 19. Closing principle
 

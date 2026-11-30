@@ -276,7 +276,7 @@ Measure false entailments, missed valid entailments, exception leakage, unresolv
 - [SPEC-006 — Provisional Method Proposal and Validation](../specs/SPEC-006-Provisional-Method-Proposal-and-Validation.md)
 - [EX-002 — Transfer SOS versus Rule SOS](EX-002-Transfer-SOS-versus-Rule-SOS.md)
 
-Links follow the planned repository layout; schema labels in this lab are illustrative and require integration review against the canonical specifications.
+Links follow the repository layout; schema labels in this lab are illustrative and require integration review against the canonical specifications.
 
 ## 17. Closing principle
 

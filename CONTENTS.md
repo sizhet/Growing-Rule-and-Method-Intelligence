@@ -9,7 +9,7 @@ Version: v0.1.0 | Authors: Sizhe Tan & GPT-Obot | License: Apache-2.0
 
 [README](README.md) · [START HERE](START-HERE.md) · [GLOSSARY](GLOSSARY.md) · [FIGURE INDEX](FIGURE-INDEX.md)
 
-This index describes the planned release manifest. A link is not evidence that its target has been implemented, validated or published. Verify all paths against the final repository before release.
+This index describes the release manifest. A link is not evidence that its target has been implemented, validated or published. Verify all paths against the final repository before release.
 
 ## 2. Research asset overview
 
@@ -149,6 +149,6 @@ All figures are conceptual illustrations. Numerical trajectories in illustration
 
 ## 12. Release integrity
 
-The planned manifest contains 71 files: 55 core assets, two implementation/relay entry files and fourteen root files. The repository is a specification-first research program. Constructed examples, formal derivations, proposed tests and empirical results must remain distinct. A score is not automatically a calibrated probability, and a proposal is not authorization. Check figure labels, file sizes, internal links, citation metadata and evidence status before depositing the release.
+The manifest contains 71 files: 55 core assets, two implementation/relay entry files and fourteen root files. The repository is a specification-first research program. Constructed examples, formal derivations, proposed tests and empirical results must remain distinct. A score is not automatically a calibrated probability, and a proposal is not authorization. Check figure labels, file sizes, internal links, citation metadata and evidence status before depositing the release.
 
 **From using mature intelligence to cultivating growing intelligence.**

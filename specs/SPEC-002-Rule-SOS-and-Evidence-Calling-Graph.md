@@ -309,7 +309,7 @@ Open residuals include dependence-aware flow capacity, temporal path constraints
 - [EX-003 — Bidirectional Max Flow Rule Discovery](../examples/EX-003-Bidirectional-Max-Flow-Rule-Discovery.md)
 - [EX-007 — LLM-Assisted Calling Graph Delta Governance](../examples/EX-007-LLM-Assisted-Calling-Graph-Delta-Governance.md)
 
-The planned repository links may not resolve until the corresponding artifacts are generated. Schema field names are proposed and require cross-SPEC conformance review before implementation.
+The repository links may not resolve until the corresponding artifacts are generated. Schema field names are proposed and require cross-SPEC conformance review before implementation.
 
 ---
 

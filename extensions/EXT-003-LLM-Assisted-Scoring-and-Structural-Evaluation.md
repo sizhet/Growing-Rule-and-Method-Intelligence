@@ -267,7 +267,7 @@ Relay targets include SIF (Scoring Tree and heterogeneous CCC), WE-SIO (object-c
 - [EXT-004 — In-Situ Delta Governance](EXT-004-LLM-Assisted-In-Situ-Delta-Governance.md)
 - [EXT-005 — Learning the Methods of Evaluation](EXT-005-Learning-the-Methods-of-Evaluation.md)
 
-Links follow the planned repository structure and require integration checking.
+Links follow the repository structure and require integration checking.
 
 ## 18. Closing principle
 
