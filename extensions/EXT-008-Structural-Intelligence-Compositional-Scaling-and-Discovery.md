@@ -4,7 +4,7 @@
 **Research program:** Growing Rule and Method Intelligence (GRMI)  
 **Authors:** Sizhe Tan & GPT-Obot  
 **Version:** v0.1.0  
-**Date:** 2026-11-28  
+**Date:** 2026-11-30  
 **License:** Apache-2.0  
 **Status:** Research hypothesis and proposed engineering extension; not an empirically established scaling law.
 

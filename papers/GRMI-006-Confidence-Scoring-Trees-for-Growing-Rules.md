@@ -4,7 +4,7 @@
 **Research program:** Growing Rule and Method Intelligence (GRMI), Research Repository 101  
 **Authors:** Sizhe Tan & GPT-Obot  
 **Version:** v0.1.0  
-**Date:** 2026-11-28  
+**Date:** 2026-11-30  
 **License:** Apache-2.0  
 **Status:** Proposed research architecture; experimental validation pending
 

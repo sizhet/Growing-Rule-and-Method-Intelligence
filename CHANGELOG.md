@@ -25,7 +25,7 @@ No experimental success or future release date is implied by these plans.
 ## [0.1.0] — Initial Research and Specification Release
 
 **Release date:** Pending formal publication.  
-**Research baseline prepared:** 2026-11-28.  
+**Research baseline prepared:** 2026-11-30.  
 **Status:** Specification-first research baseline; implementation and comparative empirical validation remain open.
 
 ### Added — Foundational Research

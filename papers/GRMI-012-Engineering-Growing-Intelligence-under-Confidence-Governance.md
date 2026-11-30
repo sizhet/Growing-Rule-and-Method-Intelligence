@@ -4,7 +4,7 @@
 **Subtitle:** Digital Inference, Provisional Transfer, and Confidence-Governed Evolution  
 **Authors:** Sizhe Tan & GPT-Obot  
 **Version:** v0.1.0  
-**Date:** 2026-11-28  
+**Date:** 2026-11-30  
 **License:** Apache-2.0  
 **Status:** Research architecture and proposed engineering design; not an implemented or empirically validated system.
 

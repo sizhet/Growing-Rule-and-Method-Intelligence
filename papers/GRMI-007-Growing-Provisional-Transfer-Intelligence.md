@@ -3,7 +3,7 @@
 **Growing Rule and Method Intelligence (GRMI)**  
 **Authors:** Sizhe Tan & GPT-Obot  
 **Version:** v0.1.0  
-**Date:** 2026-11-28  
+**Date:** 2026-11-30  
 **License:** Apache-2.0  
 **Status:** Research proposal; specification-first; empirical validation pending.
 
