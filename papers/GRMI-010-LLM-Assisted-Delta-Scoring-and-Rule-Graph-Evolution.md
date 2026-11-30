@@ -30,7 +30,7 @@ This extends the roles of LLM First and LLM Fallback into five operational roles
 
 ![In-situ Delta evaluation and Rule Calling Graph evolution](../figures/Fig-010-LLM-Assisted-In-Situ-Delta-Evaluation.png)
 
-*Figure 10 (planned): Incoming observations are preserved, interpreted by digital and LLM evaluators, and projected into a versioned graph through governed structural updates. Validation returns evidence to both the rule and its evaluation method.*
+*Figure 10: Incoming observations are preserved, interpreted by digital and LLM evaluators, and projected into a versioned graph through governed structural updates. Validation returns evidence to both the rule and its evaluation method.*
 
 ```mermaid
 flowchart TD

@@ -26,7 +26,7 @@ The first implementation should be a small deterministic environment, not a gene
 | [OPEN-QUESTIONS](OPEN-QUESTIONS.md) | Unresolved theoretical and engineering questions |
 | [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md) | Candidate comparisons and scholarly context |
 | [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md) | Stable structural claim identities and dependencies |
-| [OPEN-RESIDUALS-AND-RELAY](OPEN-RESIDUALS-AND-RELAY.md) | Outstanding work and cross-project relay (planned companion) |
+| [OPEN-RESIDUALS-AND-RELAY](OPEN-RESIDUALS-AND-RELAY.md) | Outstanding work and cross-project relay |
 
 Use CL-001–CL-018, GRMI-SC-001–GRMI-SC-018, H-001–H-015 and OQ-001–OQ-024 as the established identifier families. The mappings below are proposed work-package coverage, not automatic evidence of claim satisfaction. Reconcile exact cross-document identifiers before release. Baseline names are used rather than assigning new B01–B53 numbers that might conflict with the existing baseline catalog.
 

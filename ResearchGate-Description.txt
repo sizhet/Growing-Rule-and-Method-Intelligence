@@ -19,7 +19,7 @@ The v0.1.0 research baseline is organized around 12 papers, 8 specifications, 8 
 
 GRMI invites researchers in rule learning, active learning, automated reasoning, method learning, LLM evaluation, and hybrid AI architectures to contribute counterexamples, reproducible experiments, alternative algorithms, and localized residuals. Collective Learning can relay not only validated intelligence assets, but also the next meaningful learning opportunity.
 
-Repository (planned release location):
+Repository:
 https://github.com/sizhet/Growing-Rule-and-Method-Intelligence
 
 Keywords: Structural Intelligence; Rule Learning; Digital Inference; Method Transfer; Method Learning; Confidence Governance; Provisional Intelligence; Active Learning; Controlled Experiments; Rule SOS; ARM-CIT; APIM; LLM-Assisted Evaluation; Structural Evolution; Collective Learning.

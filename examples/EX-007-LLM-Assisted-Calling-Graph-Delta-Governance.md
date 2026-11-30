@@ -210,7 +210,7 @@ A validated semantic correction may suggest a reusable digital plugin: for examp
 
 The fixture assumes perfect accepted mock proposals and known triggers. Real trigger discovery, correlated evaluator errors, review costs, asynchronous concurrency, privacy and cross-perspective consistency remain open. In-situ review may amplify systematic bias if independent checks are weak. Preserve counterevidence and measure false rejection as well as false acceptance.
 
-Related repository paths (planned integration targets): `../specs/SPEC-002-Rule-SOS-and-Evidence-Calling-Graph.md`, `../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md`, `../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md`, `../extensions/EXT-004-LLM-Assisted-In-Situ-Delta-Governance.md`, and `../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md`. Cross-SPEC field alignment remains an integration task.
+Related repository paths: `../specs/SPEC-002-Rule-SOS-and-Evidence-Calling-Graph.md`, `../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md`, `../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md`, `../extensions/EXT-004-LLM-Assisted-In-Situ-Delta-Governance.md`, and `../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md`. Cross-SPEC field alignment remains an integration task.
 
 ## 15. Closing principle
 

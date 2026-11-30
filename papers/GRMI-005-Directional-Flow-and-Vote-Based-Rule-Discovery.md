@@ -99,7 +99,7 @@ The result suggests directional asymmetry in the selected graph. It does not est
 
 ![Directional flow and vote-based rule discovery](../figures/Fig-005-Bidirectional-Max-Flow-and-Vote-Based-Rule-Discovery.png)
 
-*Figure 5 (planned). Forward and reverse flows, bottlenecks, directional scores, and the boundary between discovery and validation.*
+*Figure 5. Forward and reverse flows, bottlenecks, directional scores, and the boundary between discovery and validation.*
 
 ## 6. Why reverse flow is not counterevidence
 

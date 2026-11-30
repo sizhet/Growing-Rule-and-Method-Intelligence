@@ -238,7 +238,7 @@ These hypotheses are conditional. They do not assert that active experimentation
 
 The proposed architecture overlaps with established work on association-rule mining, causal inference, active learning, experimental design, knowledge graphs, and uncertainty-aware decision making. Its intended research contribution is the integration of typed SOS evidence, provisional utilization, structural residual localization, controlled transfer, and lifecycle governance. Novelty relative to existing work requires a dedicated literature review.
 
-Internal GRMI reading and implementation paths (planned companion files):
+Internal GRMI reading and implementation paths:
 
 - [GRMI-001 — Program overview](GRMI-001-From-Digital-Transfer-to-Growing-Rule-and-Method-Intelligence.md)
 - [GRMI-002 — Shared digital kernel](GRMI-002-A-Shared-Digital-Kernel-for-Transfer-and-Syllogistic-Inference.md)

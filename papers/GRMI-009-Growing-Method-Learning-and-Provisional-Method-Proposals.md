@@ -326,7 +326,7 @@ Important unresolved questions include confidence calibration across heterogeneo
 
 The proposed architecture should be compared with established approaches to automated algorithm configuration, algorithm selection, program synthesis, active learning, meta-learning, experimental design, and safe exploration. This paper does not establish novelty relative to that literature; systematic comparison remains a research task.
 
-Internal research links (planned repository paths):
+Internal research links:
 
 - [GRMI-007 — Growing Provisional Transfer Intelligence](GRMI-007-Growing-Provisional-Transfer-Intelligence.md)
 - [GRMI-008 — Active Rule Maturation](GRMI-008-Active-Rule-Maturation-through-Controlled-Imitation-and-Transfer.md)
