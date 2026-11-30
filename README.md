@@ -15,8 +15,6 @@ GRMI is a specification-first research program investigating how rules, transfer
 
 ![GRMI Grand Architecture](figures/Fig-001-GRMI-Grand-Architecture.png)
 
-*Figure 1. Conceptual architecture. The functional modules shown are architectural roles, not evidence of an implemented runtime. The canonical six Brain Units are defined in SPEC-006.*
-
 ## 1. Three motivating questions
 
 - Must intelligence become mature before it becomes useful?

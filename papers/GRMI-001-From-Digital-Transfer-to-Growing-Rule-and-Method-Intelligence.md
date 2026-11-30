@@ -33,8 +33,6 @@ The research object is therefore not simply an immature rule. It is an immature 
 
 ![GRMI Grand Architecture](../figures/Fig-001-GRMI-Grand-Architecture.png)
 
-*Figure 1. Architecture illustration: shared digital representation, growing rule and transfer knowledge, confidence governance, controlled utilization, validation, and structural evolution.*
-
 ## 2. A shared digital representation kernel
 
 Imitation-Based Method Transfer (IBMT) motivates the representation:

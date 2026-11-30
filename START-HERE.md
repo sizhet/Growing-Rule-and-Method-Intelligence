@@ -21,8 +21,6 @@ This is a specification-first research program, not a claim that a complete oper
 
 ![GRMI Grand Architecture](figures/Fig-001-GRMI-Grand-Architecture.png)
 
-*Figure 1. Conceptual architecture; the diagram does not establish empirical performance.*
-
 ## 2. The five-minute entry
 
 Start with the [README](README.md), then read the abstract and central proposition of [GRMI-001](papers/GRMI-001-From-Digital-Transfer-to-Growing-Rule-and-Method-Intelligence.md). The essential distinction is between possessing a mature capability and possessing a provisional capability with an explicit learning and utilization contract.

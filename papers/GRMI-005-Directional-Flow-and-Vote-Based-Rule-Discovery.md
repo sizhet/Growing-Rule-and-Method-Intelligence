@@ -99,8 +99,6 @@ The result suggests directional asymmetry in the selected graph. It does not est
 
 ![Directional flow and vote-based rule discovery](../figures/Fig-005-Bidirectional-Max-Flow-and-Vote-Based-Rule-Discovery.png)
 
-*Figure 5. Forward and reverse flows, bottlenecks, directional scores, and the boundary between discovery and validation.*
-
 ## 6. Why reverse flow is not counterevidence
 
 For a candidate rule A → B, a directly relevant counterexample is an eligible occurrence of A followed by a failure of B within the defined outcome window. An occurrence of B followed by A is not generally such a counterexample.

@@ -104,8 +104,6 @@ flowchart TD
     V --> M
 ```
 
-*Figure 1. Conceptual co-evolution topology. Arrows represent typed learning contributions, not proof or unconditional authority. The diagram is inline; no additional figure asset is required.*
-
 ## 5. Active Partner Intelligence Maturation
 
 A passive relay delivers an available result to another unit. An active maturation relay begins with a partner's unresolved residual and deliberately selects an action that may help resolve it.
