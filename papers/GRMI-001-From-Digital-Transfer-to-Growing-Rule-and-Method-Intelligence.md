@@ -33,7 +33,7 @@ The research object is therefore not simply an immature rule. It is an immature 
 
 ![GRMI Grand Architecture](../figures/Fig-001-GRMI-Grand-Architecture.png)
 
-*Figure 1. Planned architecture illustration: shared digital representation, growing rule and transfer knowledge, confidence governance, controlled utilization, validation, and structural evolution.*
+*Figure 1. Architecture illustration: shared digital representation, growing rule and transfer knowledge, confidence governance, controlled utilization, validation, and structural evolution.*
 
 ## 2. A shared digital representation kernel
 
@@ -332,5 +332,3 @@ The practical ambition is not to eliminate uncertainty before intelligence becom
 **From using mature intelligence to cultivating growing intelligence.**
 
 ---
-
-*Research status: v0.1.0 conceptual proposal. Companion documents and the figure referenced here are planned repository assets. This paper establishes a research direction and validation agenda; it does not claim completed implementation, empirical confirmation, or priority over existing research.*

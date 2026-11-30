@@ -357,7 +357,7 @@ The architecture is compatible in principle with established work on rule learni
 
 The recommended sequence is: typed records and ledger; deterministic conformance tests; graph discovery plugin; scoring and residual queue; bounded experiment executor; independent validator; versioned CDE commits; optional LLM evaluator; then multi-unit relay. Each stage should have a runnable small example before the next stage is introduced.
 
-Planned specifications:
+Specifications:
 
 - [SPEC-001 — Digital Inference and Transfer Kernel](../specs/SPEC-001-Digital-Inference-and-Transfer-Kernel.md)
 - [SPEC-002 — Rule SOS and Evidence Calling Graph](../specs/SPEC-002-Rule-SOS-and-Evidence-Calling-Graph.md)
@@ -368,7 +368,7 @@ Planned specifications:
 - [SPEC-007 — LLM-Assisted Delta Evaluation](../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md)
 - [SPEC-008 — Growing Intelligence Lifecycle and Relay](../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md)
 
-The integrated experiment is planned in [EX-008](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md). Research status, baselines, and unresolved obligations belong in [VALIDATION-ROADMAP](../research/VALIDATION-ROADMAP.md), [CLAIMS-AND-EVIDENCE](../research/CLAIMS-AND-EVIDENCE.md), and [OPEN-RESIDUALS-AND-RELAY](../research/OPEN-RESIDUALS-AND-RELAY.md). The [implementation directory](../implementation/README.md) should distinguish planned components from executable artifacts. Links refer to the repository layout and may not resolve until companion files are generated.
+The integrated experiment is [EX-008](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md). Research status, baselines, and unresolved obligations belong in [VALIDATION-ROADMAP](../research/VALIDATION-ROADMAP.md), [CLAIMS-AND-EVIDENCE](../research/CLAIMS-AND-EVIDENCE.md), and [OPEN-RESIDUALS-AND-RELAY](../research/OPEN-RESIDUALS-AND-RELAY.md). The [implementation directory](../implementation/README.md) should distinguish components from executable artifacts. 
 
 ## 20. Conclusion
 

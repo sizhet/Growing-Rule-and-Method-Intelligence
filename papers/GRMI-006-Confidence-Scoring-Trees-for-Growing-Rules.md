@@ -30,8 +30,6 @@ The third function distinguishes a growth-oriented evaluator from a static ranki
 
 ![Multi-perspective rule refinement and confidence scoring](../figures/Fig-006-Multi-Perspective-Rule-Refinement-and-Confidence-Scoring.png)
 
-*Figure 6. Proposed CST architecture: heterogeneous evidence branches, explicit residuals, decision gates, and feedback into rule and evaluator evolution. Figure asset planned for this release.*
-
 ## 2. The growing rule as an addressable object
 
 A candidate rule is represented conceptually as
@@ -281,7 +279,7 @@ These hypotheses are conditional and falsifiable. A negative result can localize
 
 The CST is intended to reuse SIF scoring structures, WE-SIO object and SOS organization, CEVI semantic equivalence boundaries, CDE structural evolution, AQSI question generation, IBMT controlled transfer, and DGML-IFL method proposal and falsification. SP-READTI contributes the distinction between pre-confidence and decision timing. These are architectural relationships, not evidence of implemented interoperability.
 
-Planned companion documents:
+Companion documents:
 
 - [SPEC-004 — Growing Rule Confidence Contract](../specs/SPEC-004-Growing-Rule-Confidence-Contract.md)
 - [SPEC-007 — LLM-Assisted Delta Evaluation](../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md)

@@ -56,8 +56,6 @@ The shared kernel provides addressing, candidate retrieval, applicability checki
 
 ![Shared Digital Inference and Transfer Kernel](../figures/Fig-002-Shared-Digital-Inference-and-Transfer-Kernel.png)
 
-*Figure 2. Proposed shared kernel with distinct inference and transfer contracts. The figure is a planned companion asset.*
-
 ## 3. Digital syllogistic inference
 
 Consider a categorical rule expressed in modern predicate notation:

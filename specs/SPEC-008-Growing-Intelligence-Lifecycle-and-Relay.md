@@ -309,7 +309,7 @@ Relevant research relays include:
 - [EX-008 — Integrated Growing Rule and Method Learning Loop](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
 
-Links to planned companion documents are retained as repository integration targets.
+Links to companion documents are retained as repository integration targets.
 
 ## 19. Engineering invariants
 

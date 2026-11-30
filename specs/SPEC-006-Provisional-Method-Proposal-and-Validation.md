@@ -293,7 +293,7 @@ A negative result is informative: if governed early utilization fails to improve
 
 Open research questions include grammar expressiveness versus search cost, calibration of heterogeneous scores, optimal experiment selection, independence under shared model ancestry, cross-perspective method identity, non-reversible operations, asynchronous relay scheduling, and dependency invalidation at scale. These are not resolved by this specification.
 
-Related texts: [GRMI-009](../papers/GRMI-009-Growing-Method-Learning-and-Provisional-Method-Proposals.md), [GRMI-012](../papers/GRMI-012-Engineering-Growing-Intelligence-under-Confidence-Governance.md), [EX-006](../examples/EX-006-Provisional-Method-Learning-under-Competition.md), [EX-008](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md), and [EXT-005](../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md). Some linked documents are planned. Cross-spec schema harmonization and implementation remain pending.
+Related texts: [GRMI-009](../papers/GRMI-009-Growing-Method-Learning-and-Provisional-Method-Proposals.md), [GRMI-012](../papers/GRMI-012-Engineering-Growing-Intelligence-under-Confidence-Governance.md), [EX-006](../examples/EX-006-Provisional-Method-Learning-under-Competition.md), [EX-008](../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md), and [EXT-005](../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md). 
 
 ## 20. Closing principle
 

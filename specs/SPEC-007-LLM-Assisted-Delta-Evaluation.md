@@ -309,7 +309,7 @@ The hypothesis is that earlier semantic intervention reduces avoidable structura
 
 Open questions include optimal invocation policy, cross-model calibration, correlated evaluator errors, prompt sensitivity, graph projection quality, granularity evolution, privacy-preserving context assembly, and the cost of independent validation. Whether LLM-assisted structural evaluation can reliably become a reusable digital method remains open.
 
-Related planned artifacts:
+Related artifacts:
 
 - [GRMI-010 — LLM-Assisted Delta Scoring and Rule Graph Evolution](../papers/GRMI-010-LLM-Assisted-Delta-Scoring-and-Rule-Graph-Evolution.md)
 - [EX-007 — LLM-Assisted Calling Graph Delta Governance](../examples/EX-007-LLM-Assisted-Calling-Graph-Delta-Governance.md)

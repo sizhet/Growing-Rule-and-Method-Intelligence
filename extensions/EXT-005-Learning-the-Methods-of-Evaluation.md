@@ -279,7 +279,7 @@ Open residuals include rubric extraction from implicit LLM capability, calibrati
 | BLB-SHI | Semantic-to-digital evaluation capability relay |
 | UIERU / APIM | Mutual maturation of task and evaluation intelligence |
 
-Related GRMI documents: `EXT-001-Active-Partner-Intelligence-Maturation.md`, `EXT-002-Boolean-Compositional-Two-Ways-CCC.md`, `EXT-003-LLM-Assisted-Scoring-and-Structural-Evaluation.md`, `EXT-004-LLM-Assisted-In-Situ-Delta-Governance.md`, `../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md`, and `../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md`. Repository integration and cross-program links require verification. Related-work comparison with active learning, meta-learning, learned evaluators, and measurement theory remains planned.
+Related GRMI documents: `EXT-001-Active-Partner-Intelligence-Maturation.md`, `EXT-002-Boolean-Compositional-Two-Ways-CCC.md`, `EXT-003-LLM-Assisted-Scoring-and-Structural-Evaluation.md`, `EXT-004-LLM-Assisted-In-Situ-Delta-Governance.md`, `../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md`, and `../examples/EX-008-Integrated-Growing-Rule-and-Method-Learning-Loop.md`. 
 
 ## 18. Conclusion
 

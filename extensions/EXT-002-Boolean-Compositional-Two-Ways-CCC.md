@@ -236,7 +236,7 @@ Suggested Relay destinations: SIF for the compositional kernel; WE-SIO for objec
 - [SPEC-008 — Growing Intelligence Lifecycle and Relay](../specs/SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md)
 - [EXT-001 — Active Partner Intelligence Maturation](EXT-001-Active-Partner-Intelligence-Maturation.md)
 - [EXT-003 — LLM-Assisted Scoring and Structural Evaluation](EXT-003-LLM-Assisted-Scoring-and-Structural-Evaluation.md)
-- Planned illustration: `../figures/Fig-012-Boolean-Compositional-Two-Ways-CCC.png`.
+- Illustration: `../figures/Fig-012-Boolean-Compositional-Two-Ways-CCC.png`.
 
 ## 18. Closing principle
 

@@ -50,7 +50,7 @@ A Transfer SOS entry does not prove that its method works universally. A Rule SO
 
 ![Transfer SOS versus Rule SOS](../figures/Fig-003-Transfer-SOS-versus-Rule-SOS.png)
 
-*Figure 1. Planned illustration: two evidence-organization modes connected by controlled validation and feedback.*
+*Figure 1. Illustration: two evidence-organization modes connected by controlled validation and feedback.*
 
 ## 3. Transfer SOS: accumulating bounded validation
 

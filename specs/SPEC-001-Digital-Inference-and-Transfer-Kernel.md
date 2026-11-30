@@ -295,7 +295,7 @@ LLM assistance, automatic ontology evolution, multi-plane retrieval, distributed
 
 Open questions include perspective alignment across heterogeneous schemas, scalable equivalence checking, compositional operation adapters, confidence calibration under distribution shift, and efficient invalidation of dependent units. The comparative benefit of a shared kernel versus separate engines remains an empirical question.
 
-Related planned specifications:
+Related specifications:
 
 - [SPEC-005 — Controlled Imitation and Transfer Experiment](SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md)
 - [SPEC-006 — Provisional Method Proposal and Validation](SPEC-006-Provisional-Method-Proposal-and-Validation.md)

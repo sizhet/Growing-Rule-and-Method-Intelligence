@@ -248,7 +248,7 @@ Within GRMI, continue through [GRMI-011](../papers/GRMI-011-The-Co-Evolution-of-
 
 Suggested cross-program relay targets: IBMT (controlled transfer as partner assistance), DGML-IFL (Brain Unit learning contracts), UIERU (relay of learning opportunities), AQSI (partner-directed question generation), and LLM–SI hybrid intelligence (evaluation co-evolution). These are proposed relay destinations, not claims that the external repositories have been updated.
 
-Planned figure: `../figures/Fig-011-Active-Partner-Intelligence-Maturation.png`.
+Figure: `../figures/Fig-011-Active-Partner-Intelligence-Maturation.png`.
 
 ## 17. Conclusion
 

@@ -152,7 +152,7 @@ Report effect sizes and uncertainty intervals where justified, not only averages
 
 ## 16. Internal research relay
 
-The following planned repository documents provide the local research context:
+The following repository documents provide the local research context:
 
 - [Claims and evidence](CLAIMS-AND-EVIDENCE.md), [testable hypotheses](TESTABLE-HYPOTHESES.md), and [open questions](OPEN-QUESTIONS.md).
 - [Validation roadmap](VALIDATION-ROADMAP.md) and [structural claims registry](STRUCTURAL-CLAIMS-REGISTRY.md).

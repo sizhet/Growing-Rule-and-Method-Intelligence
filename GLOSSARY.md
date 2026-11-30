@@ -284,7 +284,7 @@ Research hypothesis states are separate: NOT_TESTED, INCONCLUSIVE, SUPPORTED_IN_
 
 ## 15. Source map and terminology governance
 
-The following planned repository assets provide more detailed contracts:
+The following repository assets provide more detailed contracts:
 
 - [Digital inference and transfer kernel](specs/SPEC-001-Digital-Inference-and-Transfer-Kernel.md)
 - [Rule SOS and evidence graph](specs/SPEC-002-Rule-SOS-and-Evidence-Calling-Graph.md)

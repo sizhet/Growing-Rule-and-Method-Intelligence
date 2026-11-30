@@ -169,8 +169,6 @@ The maturity contract separately defines the scope, acceptance tests, independen
 
 ![Growing Provisional Transfer Lifecycle](../figures/Fig-007-Growing-Provisional-Transfer-Lifecycle.png)
 
-*Figure 7. Planned architecture: source retrieval, provisional proposal, governed trial, residual localization, adaptation, independent validation, and lifecycle relay. The figure is a planned repository asset.*
-
 ```text
 Source Method Retrieval
         |
@@ -342,8 +340,6 @@ The proposed architecture preserves the following invariants:
 Open research residuals include the selection of source-method granularity, the discovery of useful target mappings, the identifiability of failure causes, the valuation of information, the calibration of transfer confidence, and the cost of maintaining evolving applicability scopes. The relationship to transfer learning, case-based reasoning, analogical problem solving, safe exploration, and automated algorithm configuration requires systematic literature comparison. This paper does not claim novelty over all such approaches.
 
 ## 17. Repository integration and relay
-
-The following companion files define the intended research interfaces. Links to assets not yet generated are planned repository links.
 
 - [GRMI-002 — Shared Digital Kernel](GRMI-002-A-Shared-Digital-Kernel-for-Transfer-and-Syllogistic-Inference.md)
 - [GRMI-003 — Transfer SOS versus Rule SOS](GRMI-003-Transfer-SOS-versus-Rule-SOS.md)

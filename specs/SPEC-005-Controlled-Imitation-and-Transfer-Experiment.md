@@ -280,8 +280,6 @@ Related repository artifacts:
 - [SPEC-006 — Provisional Method Proposal and Validation](SPEC-006-Provisional-Method-Proposal-and-Validation.md)
 - [SPEC-008 — Growing Intelligence Lifecycle and Relay](SPEC-008-Growing-Intelligence-Lifecycle-and-Relay.md)
 
-Some linked companion artifacts are planned and may not yet exist. Integration and conformance review are required before implementation claims.
-
 ## 20. Closing principle
 
 > Localize the residual. Design the informative transfer. Execute within the contract. Preserve the outcome. Help the partner intelligence mature.

@@ -80,7 +80,7 @@ These extensions preserve research spillovers as independently addressable asset
 
 The v0.1.0 release manifest is designed around the following assets:
 
-| Asset category | Planned count |
+| Asset category | Count |
 |---|---:|
 | Research papers | 12 |
 | Specifications | 8 |
@@ -90,7 +90,7 @@ The v0.1.0 release manifest is designed around the following assets:
 | Conceptual figures | 12 |
 | **Core research assets** | **55** |
 
-The complete planned repository includes 71 files, including navigation, implementation and relay entry points, citation metadata, license and release materials. See [CONTENTS.md](CONTENTS.md) for the detailed manifest and [FIGURE-INDEX.md](FIGURE-INDEX.md) for figure placement and interpretation boundaries.
+The complete repository includes 71 files, including navigation, implementation and relay entry points, citation metadata, license and release materials. See [CONTENTS.md](CONTENTS.md) for the detailed manifest and [FIGURE-INDEX.md](FIGURE-INDEX.md) for figure placement and interpretation boundaries.
 
 ## 6. Bottom-up implementation priorities
 

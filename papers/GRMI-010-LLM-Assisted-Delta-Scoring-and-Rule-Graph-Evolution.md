@@ -308,8 +308,6 @@ Related repository materials:
 - [EXT-005 — Learning the Methods of Evaluation](../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
 
-Links to later repository components are planned and may not yet resolve. Relay opportunities include SIF, CDE, WE-SIO, DGML-IFL, IBMT, and hybrid LLM–SI research. The immediate priority is a small reproducible MVP rather than a comprehensive autonomous graph platform.
-
 ## 19. Conclusion
 
 A growing Rule Calling Graph is not merely a container of accumulated events. It is an evolving interpretation of evidence, and its quality depends on how each meaningful Delta is governed. LLM assistance can potentially contribute at this boundary by exposing semantic ambiguity, discovering missing perspectives, and proposing informative validation tasks. Digital intelligence supplies explicit constraints, reproducibility, and accountable structural operations. Independent evidence remains the basis for promotion.

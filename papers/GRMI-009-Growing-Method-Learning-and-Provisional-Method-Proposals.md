@@ -142,8 +142,6 @@ The proposed contract complements [SPEC-006](../specs/SPEC-006-Provisional-Metho
 
 ![Provisional Method Proposal and Brain Unit Relay](../figures/Fig-009-Provisional-Method-Proposal-and-Brain-Unit-Relay.png)
 
-*Figure 9. Candidate multi-unit organization for growing method learning. Planned figure; not evidence of an implemented system.*
-
 The DGML-IFL organization can be interpreted as a network of cooperating responsibilities:
 
 | Brain Unit | Contribution to growing methods |

@@ -83,8 +83,6 @@ The transformation is partial. It applies only to residuals for which an informa
 
 ![Fig-008 — Active Rule Maturation through Controlled Transfer](../figures/Fig-008-Active-Rule-Maturation-through-Controlled-Transfer.png)
 
-*Figure 8. Proposed bidirectional relay between growing Rule SOS and controlled Transfer SOS. The figure is a planned companion asset.*
-
 ## 4. Residual-first experimental question generation
 
 The next experiment should not merely repeat the most successful previous transfer. It should address a consequential uncertainty.
@@ -192,7 +190,7 @@ status: proposed
 
 A proposal is not an executed experiment. An executed experiment is not necessarily a valid experiment. A valid outcome is not necessarily support for the rule. Each transition must be represented separately.
 
-See [SPEC-005](../specs/SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md) for the planned normative interface.
+See [SPEC-005](../specs/SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md) for the normative interface.
 
 ## 9. Two-plane evidence organization
 

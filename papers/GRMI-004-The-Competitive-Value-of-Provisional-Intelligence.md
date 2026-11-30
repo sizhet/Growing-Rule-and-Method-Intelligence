@@ -82,8 +82,6 @@ Thresholds are context-dependent policy parameters, not universal constants. Whe
 
 ![Fig-004 — Provisional Intelligence and Competitive Utilization](../figures/Fig-004-Provisional-Intelligence-and-Competitive-Utilization.png)
 
-*Planned figure: separate utilization eligibility, maturity, risk exposure, and the feedback path from controlled practice to evidence. Thresholds are illustrative.*
-
 ## 5. A Decision Model for Early Utilization
 
 Let an action policy a be selected from a reliable baseline, a controlled trial, immediate broader deployment, or waiting. A conceptual decision objective is:
@@ -301,8 +299,6 @@ The GRMI research contribution to investigate is the integration of provisional 
 - [EX-006 — Provisional Method Learning under Competition](../examples/EX-006-Provisional-Method-Learning-under-Competition.md)
 - [EXT-007 — Competitive Intelligence and Early Utilization](../extensions/EXT-007-Competitive-Intelligence-and-Early-Utilization.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
-
-Links to subsequent planned assets are intentional placeholders for the complete v0.1.0 repository.
 
 ## 16. Conclusion
 

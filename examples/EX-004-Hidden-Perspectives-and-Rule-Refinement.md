@@ -240,7 +240,7 @@ Report precision among covered cases, scope coverage, outcome coverage, abstenti
 - Can active experiments reduce the cost of discovering hidden conditions compared with passive observation or random probing?
 - How should Boolean-compositional CCC represent uncertain and partially aligned evaluations?
 
-Relay to [EX-005](EX-005-Controlled-Transfer-for-Active-Rule-Maturation.md), [EXT-002](../extensions/EXT-002-Boolean-Compositional-Two-Ways-CCC.md), and [EXT-005](../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md). These are planned repository-relative links; verify them during integration.
+Relay to [EX-005](EX-005-Controlled-Transfer-for-Active-Rule-Maturation.md), [EXT-002](../extensions/EXT-002-Boolean-Compositional-Two-Ways-CCC.md), and [EXT-005](../extensions/EXT-005-Learning-the-Methods-of-Evaluation.md). 
 
 ## 18. Closing principle
 

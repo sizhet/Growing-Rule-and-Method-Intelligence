@@ -263,7 +263,7 @@ Use the following outcome vocabulary: NOT_TESTED, INCONCLUSIVE, SUPPORTED_IN_SCO
 
 Relay unresolved questions to the relevant research assets: IBMT for controlled transfer, DGML-IFL and MET for method learning, SIF for scoring and CCC composition, CDE for structural evolution, AQSI for question generation, MES-SI for multi-plane discovery, SP-READTI for active waiting, UIERU for partner maturation, and ISGFTR for compositional discovery. These are proposed research connections, not claims of completed integration.
 
-Companion documents: [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md), [BASELINES-AND-RELATED-WORK.md](BASELINES-AND-RELATED-WORK.md), [STRUCTURAL-CLAIMS-REGISTRY.md](STRUCTURAL-CLAIMS-REGISTRY.md), [VALIDATION-ROADMAP.md](VALIDATION-ROADMAP.md), and [OPEN-RESIDUALS-AND-RELAY.md](OPEN-RESIDUALS-AND-RELAY.md). Companion links are planned repository paths and require release-time verification.
+Companion documents: [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md), [BASELINES-AND-RELATED-WORK.md](BASELINES-AND-RELATED-WORK.md), [STRUCTURAL-CLAIMS-REGISTRY.md](STRUCTURAL-CLAIMS-REGISTRY.md), [VALIDATION-ROADMAP.md](VALIDATION-ROADMAP.md), and [OPEN-RESIDUALS-AND-RELAY.md](OPEN-RESIDUALS-AND-RELAY.md). 
 
 > Do not merely demonstrate that growing intelligence can work. Discover where it works, where it fails, what it costs, and what evidence would change our judgment.
 

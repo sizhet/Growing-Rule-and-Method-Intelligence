@@ -288,7 +288,7 @@ The central hypothesis is that directional graph structure can add useful discov
 
 Open research includes provenance-constrained flow, shared evidence budgets across paths, context-specific capacity learning, exposure bias, dynamic graph maintenance, threshold calibration, Boolean-compositional CCC and learning the evaluation method itself. These are not mandatory MVP capabilities.
 
-Relay targets: [EX-003](../examples/EX-003-Bidirectional-Max-Flow-Rule-Discovery.md), [EX-004](../examples/EX-004-Hidden-Perspectives-and-Rule-Refinement.md), [EXT-003](../extensions/EXT-003-LLM-Assisted-Scoring-and-Structural-Evaluation.md), and [Validation Roadmap](../research/VALIDATION-ROADMAP.md). Planned companion links may not yet resolve in the development repository.
+Relay targets: [EX-003](../examples/EX-003-Bidirectional-Max-Flow-Rule-Discovery.md), [EX-004](../examples/EX-004-Hidden-Perspectives-and-Rule-Refinement.md), [EXT-003](../extensions/EXT-003-LLM-Assisted-Scoring-and-Structural-Evaluation.md), and [Validation Roadmap](../research/VALIDATION-ROADMAP.md).
 
 ## 18. Closing principle
 

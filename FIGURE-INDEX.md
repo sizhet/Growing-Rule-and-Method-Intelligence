@@ -287,8 +287,6 @@ Before release, verify each of the following:
 - [ ] Confirm relative links, captions, accessibility descriptions and figure references.
 - [ ] Record material revisions and source version in CHANGELOG.md.
 
-The figure index specifies intended content and planned paths. It does not certify the actual image pixels, file sizes or repository links. The canonical specifications and evidence records take precedence over illustrative labels.
-
 ## 8. Figure evolution and provenance
 
 Retain the stable figure ID for a compatible visual revision. If the underlying semantics change materially, record the source claim and definition versions, the reason for revision and affected documents. Preserve historical figures in tagged releases rather than silently rewriting the historical record.

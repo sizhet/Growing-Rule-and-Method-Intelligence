@@ -379,7 +379,7 @@ The broader Structural Intelligence Compositional Scaling Hypothesis suggests th
 
 Relevant established research areas include inductive rule learning, active learning, experimental design, transfer learning, meta-learning, multi-agent learning, and adaptive evaluation. GRMI does not claim to originate these areas. Its proposed contribution is the particular integration of typed SOS evidence, provisional utilization contracts, residual-driven partner maturation, and constrained cross-family evolution. A systematic literature comparison remains pending.
 
-The following planned repository documents provide complementary entry points:
+The following repository documents provide complementary entry points:
 
 - [GRMI-003 — Transfer SOS versus Rule SOS](GRMI-003-Transfer-SOS-versus-Rule-SOS.md)
 - [GRMI-006 — Confidence Scoring Trees](GRMI-006-Confidence-Scoring-Trees-for-Growing-Rules.md)

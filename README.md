@@ -172,7 +172,7 @@ Combinatorial candidate growth is mathematically distinct from useful intelligen
 | [implementation/](implementation/README.md) | Planned engineering implementation |
 | [relay/](relay/README.md) | Incremental Relay Pieces |
 
-The v0.1.0 documentation plan contains 12 papers, 8 specifications, 8 examples, 8 extensions, 7 research documents, and 12 figures, plus navigation and publication assets. Links to planned assets become operational when those files are installed in the repository.
+The v0.1.0 documentations contain 12 papers, 8 specifications, 8 examples, 8 extensions, 7 research documents, and 12 figures, plus navigation and publication assets. 
 
 ## 12. Research and validation assets
 
