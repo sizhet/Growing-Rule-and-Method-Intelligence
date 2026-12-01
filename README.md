@@ -217,6 +217,8 @@ Version: 0.1.0 (2026).
 
 See [CITATION.cff](CITATION.cff) for citation metadata and [LICENSE](LICENSE) for Apache-2.0 terms. A DOI should be added only after registration and verification. See [CHANGELOG.md](CHANGELOG.md) for version history.
 
+DOI: 10.5281/zenodo.24702899
+
 ---
 
 ## 📚 DBM-SI Series Navigation
