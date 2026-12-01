@@ -70,7 +70,7 @@ The detailed kernel and its contracts are developed in [GRMI-002](GRMI-002-A-Sha
 
 ## 3. Transfer SOS and Rule SOS: two different evidence regimes
 
-SOS denotes the State–Object–Servo knowledge organization used in the surrounding SI research program. Here, a Transfer SOS organizes source states, operations, target states, and transfer outcomes; a Rule SOS organizes evidence relevant to candidate relations and rules.
+SOS denotes the State–Operation–State knowledge organization used in the surrounding SI research program. Here, a Transfer SOS organizes source states, operations, target states, and transfer outcomes; a Rule SOS organizes evidence relevant to candidate relations and rules.
 
 In a controlled transfer trial, the system can often observe whether a specified operation achieved a specified result. Such evidence is comparatively direct, although measurement error, context changes, and incomplete outcome definitions remain possible.
 

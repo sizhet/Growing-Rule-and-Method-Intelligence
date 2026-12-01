@@ -99,7 +99,7 @@ This is an illustrative interface, not an implemented schema. A missing risk bud
 
 ## 4. Transfer SOS as a growing knowledge organization
 
-Transfer SOS (State–Object–Servo) can organize source methods, target scenes, transition records, applicability conditions, and validated adaptation deltas for on-demand retrieval. Its value is not simply storing successful transitions but making their conditions and limitations discoverable.
+Transfer SOS (State–Operation–State) can organize source methods, target scenes, transition records, applicability conditions, and validated adaptation deltas for on-demand retrieval. Its value is not simply storing successful transitions but making their conditions and limitations discoverable.
 
 A controlled transfer observation can record:
 

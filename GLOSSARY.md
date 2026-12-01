@@ -55,7 +55,7 @@ For example, if `A′ ⊆ A` and every member of `A` satisfies `B`, then every m
 
 | Term | Working definition |
 |---|---|
-| **SOS — State–Object–Servo** | A structural organization and retrieval mechanism for state-related objects, transitions, and associated knowledge. |
+| **SOS — State–Operation–State** | A structural organization and retrieval mechanism for state-related objects, transitions, and associated knowledge. |
 | **Rule SOS** | An SOS organization of rule candidates, observations, supporting and opposing evidence, scope, residuals, and validation history. |
 | **Transfer SOS** | An SOS organization of source-to-target mappings, transferred operations, adaptations, and assessed target outcomes. |
 | **Method SOS** | An SOS organization of problem contexts, methods, applicability, outcomes, and method evolution. |

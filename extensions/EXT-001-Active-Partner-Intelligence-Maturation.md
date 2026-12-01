@@ -30,7 +30,7 @@ These categories overlap. A feedback or relay operation becomes an APIM operatio
 
 ## 2. The motivating asymmetry: Transfer SOS and Rule SOS
 
-SOS denotes State–Object–Servo organization in this research program. In controlled transfer, a source method is applied to a target state under a declared operation and acceptance test. The resulting success, failure, or unknown outcome can often be recorded directly within that experimental scope.
+SOS denotes State–Operation–State organization in this research program. In controlled transfer, a source method is applied to a target state under a declared operation and acceptance test. The resulting success, failure, or unknown outcome can often be recorded directly within that experimental scope.
 
 Rule SOS, by contrast, may aggregate observations from heterogeneous subjects, contexts, times, and acquisition processes. Directional flow and vote-based evidence can suggest a rule without establishing its validity. Hidden perspectives can make a seemingly strong rule unreliable or make a useful scoped rule appear weak.
 

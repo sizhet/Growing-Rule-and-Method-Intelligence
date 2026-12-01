@@ -13,7 +13,7 @@
 
 ## 1. Purpose
 
-This laboratory compares two kinds of State–Object–Servo (SOS) knowledge accumulation in the same school-bus routing environment:
+This laboratory compares two kinds of State–Operation–State (SOS) knowledge accumulation in the same school-bus routing environment:
 
 - **Transfer SOS:** records the observed outcomes of applying a specified operation to a specified target state under a validation contract.
 - **Rule SOS:** accumulates evidence about a potentially reusable relationship among states, operations, outcomes, and contexts.

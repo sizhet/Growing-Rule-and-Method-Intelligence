@@ -16,7 +16,7 @@ All data below are synthetic. The reference calculation is deliberately small an
 
 Read [SPEC-002](../specs/SPEC-002-Rule-SOS-and-Evidence-Calling-Graph.md), [SPEC-003](../specs/SPEC-003-Directional-Flow-and-Vote-Scoring.md), [SPEC-004](../specs/SPEC-004-Growing-Rule-Confidence-Contract.md), [SPEC-005](../specs/SPEC-005-Controlled-Imitation-and-Transfer-Experiment.md) and [SPEC-007](../specs/SPEC-007-LLM-Assisted-Delta-Evaluation.md).
 
-SOS denotes State–Object–Servo. A Perspective is a versioned projection or partition of an evidence population. A Residual is an explicitly recorded unresolved discrepancy, not necessarily a numeric error. A rule's observed conditional frequency is neither its causal effect nor its calibrated probability of future success.
+SOS denotes State–Operation–State. A Perspective is a versioned projection or partition of an evidence population. A Residual is an explicitly recorded unresolved discrepancy, not necessarily a numeric error. A rule's observed conditional frequency is neither its causal effect nor its calibrated probability of future success.
 
 Use three-valued predicates (TRUE, FALSE, UNKNOWN). UNKNOWN MUST NOT be treated as FALSE. An unresolved antecedent produces an abstention, not an automatic rejection or authorization.
 

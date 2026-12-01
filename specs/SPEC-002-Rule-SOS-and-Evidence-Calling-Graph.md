@@ -8,7 +8,7 @@
 
 ## 1. Purpose
 
-This specification defines the evidence substrate of Growing Rule Intelligence. A Rule SOS (State–Object–Servo) organizes addressable observations, state relationships, candidate rules, and their evolving evidence. An Evidence Calling Graph provides a directed, perspective-dependent projection of that substrate for discovery, localization, scoring, and controlled validation.
+This specification defines the evidence substrate of Growing Rule Intelligence. A Rule SOS (State–Operation–State) organizes addressable observations, state relationships, candidate rules, and their evolving evidence. An Evidence Calling Graph provides a directed, perspective-dependent projection of that substrate for discovery, localization, scoring, and controlled validation.
 
 Unlike a Transfer SOS populated by directly tested transfers, a Rule SOS may contain ambiguous observational associations, incomplete outcomes, hidden conditions, and incompatible interpretations. Its graph MUST NOT be treated as a collection of established implications.
 

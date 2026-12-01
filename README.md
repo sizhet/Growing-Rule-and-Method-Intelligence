@@ -51,7 +51,7 @@ See [GRMI-002](papers/GRMI-002-A-Shared-Digital-Kernel-for-Transfer-and-Syllogis
 
 ## 4. Transfer SOS versus Rule SOS
 
-SOS (State–Object–Servo) organizes state-related knowledge for retrieval and evolution. A controlled transfer can often be evaluated directly against an explicit target contract. An observational rule, by contrast, may depend on hidden perspectives, confounding, sampling bias, temporal changes, and ambiguous edge semantics.
+SOS (State–Operation–State) organizes state-related knowledge for retrieval and evolution. A controlled transfer can often be evaluated directly against an explicit target contract. An observational rule, by contrast, may depend on hidden perspectives, confounding, sampling bias, temporal changes, and ambiguous edge semantics.
 
 | Transfer SOS | Rule SOS |
 |---|---|
